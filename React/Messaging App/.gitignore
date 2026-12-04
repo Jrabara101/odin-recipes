@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+dist/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Rails logs, temp, local SQLite DBs & local uploaded blobs
+server/log/*
+!server/log/.keep
+server/tmp/*
+!server/tmp/.keep
+server/storage/*
+!server/storage/.keep
+server/config/master.key
+
+# Editor & OS
+.DS_Store
+Thumbs.db
